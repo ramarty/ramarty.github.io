@@ -3,5 +3,8 @@ main:
   - title: "Publications"
     url: /publications1/
 
+  - title: "Publications HTML"
+    url: /publications2/
+
   - title: "Software"
     url: /software/
