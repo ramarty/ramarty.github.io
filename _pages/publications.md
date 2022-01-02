@@ -19,6 +19,8 @@ redirect_from:
 
 [``A Top-Down Approach to Estimating Spatially Heterogeneous Impacts of Development Aid on Vegetative Carbon Sequestration``](https://www.mdpi.com/2071-1050/9/3/409) (with Daniel Runfola, Ariel BenYishay, Jeffery Tanner, Graeme Buchanan, Jyoteshwar Nagol, Matthias Leu, Seth Goodman, and Rachel Trichler). 2017. *Sustainability*
 
+[``Taking the health aid debate to the subnational level: the impact and allocation of foreign health aid in Malawi``](https://gh.bmj.com/content/2/1/e000129) (with Carrie B. Dolan, Matthias Leu, and Daniel Runfola). 2017. *BMJ Global Health*
+
 ## Working Papers
 
 ## Blogs
