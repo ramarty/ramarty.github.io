@@ -1,16 +1,17 @@
 ---
-layout: archive
-title: "Publications"
-permalink: /publications/
+permalink: /markdown/
+title: "Markdown"
 author_profile: true
+redirect_from:
+  - /md/
+  - /markdown.html
 ---
 
-{% if author.googlescholar %}
-  You can also find my articles on <u><a href="{{author.googlescholar}}">my Google Scholar profile</a>.</u>
-{% endif %}
+## Peer Reviewed Articles
 
-{% include base_path %}
+## Working Papers
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+## Blogs
+
+* [World Bank Blogs](https://blogs.worldbank.org/team/robert-marty)
+* [AidData Blogs](https://www.aiddata.org/people/robert-marty)
