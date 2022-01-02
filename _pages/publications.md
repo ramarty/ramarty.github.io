@@ -21,6 +21,8 @@ redirect_from:
 
 [``Taking the health aid debate to the subnational level: the impact and allocation of foreign health aid in Malawi``](https://gh.bmj.com/content/2/1/e000129) (with Carrie B. Dolan, Matthias Leu, and Daniel Runfola). 2017. *BMJ Global Health*
 
+[``Developing Conceptual and Methodological Foundations in Community Engagement``](https://digitalcommons.northgeorgia.edu/jces/vol8/iss1/3/) (with David P. Aday Jr., Joanna K. Weeks, Christiana E. Sherman, and Rebecca L. Silverstein). 2015. *Journal of Community Engagement and Scholarship*
+
 ## Working Papers
 
 ## Blogs
