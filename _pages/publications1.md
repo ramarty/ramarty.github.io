@@ -10,7 +10,7 @@ redirect_from:
 ## Peer Reviewed Articles
 
 <p style="font-family: times, serif; font-size:11pt>
-["Applying machine learning and geolocation techniques to social media data (Twitter) to develop a resource for urban planning"](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244317) (with Sveta Milusheva, Robert Guadalupe Bedoya, Sarah Williams, Elizabeth Resor, and Arianna Legovini). 2021. *PLOS ONE*
+["Applying machine learning and geolocation techniques to social media data (Twitter) to develop a resource for urban planning"](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244317) (with Sveta Milusheva, Guadalupe Bedoya, Sarah Williams, Elizabeth Resor, and Arianna Legovini). 2021. *PLOS ONE*
 * [Replication Package](https://github.com/worldbank/geolocation-twitter-urban-planning)
 * [Featured in World Development Report 2021](https://wdr2021.worldbank.org/spotlights/repurposing-data-to-make-roads-safer/)
 </p>
