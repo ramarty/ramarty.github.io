@@ -2,3 +2,6 @@
 main:
   - title: "Publications"
     url: /publications1/
+
+  - title: "Software"
+    url: /software/
