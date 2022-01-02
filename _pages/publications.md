@@ -1,10 +1,10 @@
 ---
-permalink: /markdown/
-title: "Markdown"
+permalink: /publications/
+title: "Publications"
 author_profile: true
 redirect_from:
   - /md/
-  - /markdown.html
+  - /publications.html
 ---
 
 ## Peer Reviewed Articles
