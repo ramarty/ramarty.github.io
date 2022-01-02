@@ -1,10 +1,10 @@
 ---
-permalink: /publications/
+permalink: /publications1/
 title: "Publications"
 author_profile: true
 redirect_from:
   - /md/
-  - /publications.html
+  - /publications1.html
 ---
 
 ## Peer Reviewed Articles
