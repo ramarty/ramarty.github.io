@@ -2,201 +2,30 @@
 permalink: /markdown/
 title: "Markdown"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /md/
   - /markdown.html
 ---
 
-## Locations of key files/directories
+## Peer Reviewed Articles
 
-* Basic config options: _config.yml
-* Top navigation bar config: _data/navigation.yml
-* Single pages: _pages/
-* Collections of pages are .md or .html files in:
-  * _publications/
-  * _portfolio/
-  * _posts/
-  * _teaching/
-  * _talks/
-* Footer: _includes/footer.html
-* Static files (like PDFs): /files/
-* Profile image (can set in _config.yml): images/profile.png
+[``Applying machine learning and geolocation techniques to social media data (Twitter) to develop a resource for urban planning``](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244317) (with Sveta Milusheva, Robert Guadalupe Bedoya, Sarah Williams, Elizabeth Resor, and Arianna Legovini). 2021. *PLOS ONE*
+* [Replication Package](https://github.com/worldbank/geolocation-twitter-urban-planning)
 
-## Tips and hints
+[``Foreign Aid and Soft Power: Great Power Competition in Africa in the Early 21st Century``](https://www.cambridge.org/core/journals/british-journal-of-political-science/article/abs/foreign-aid-and-soft-power-great-power-competition-in-africa-in-the-early-twentyfirst-century/55AECCCE48807135072DCB453ED492F1) (with Robert Blair and Philip Roessler). 2021. *British Journal of Political Science*
 
-* Name a file ".md" to have it render in markdown, name it ".html" to render in HTML.
-* Go to the [commit list](https://github.com/academicpages/academicpages.github.io/commits/master) (on your repo) to find the last version Github built with Jekyll. 
-  * Green check: successful build
-  * Orange circle: building
-  * Red X: error
-  * No icon: not built
+[``The impact of aid on health outcomes in Uganda``](https://onlinelibrary.wiley.com/doi/abs/10.1002/hec.3632) (with Tonny Odokonyero, Tony Muhumuza, Alex T. Ijjo, and Godfrey Owot Moses). 2018. *Health Economics*
+* [Working paper version](https://www.aiddata.org/publications/sub-national-perspectives-on-aid-effectiveness-impact-of-aid-on-health-outcomes-in-uganda)
 
-## Resources
- * [Liquid syntax guide](https://shopify.github.io/liquid/tags/control-flow/)
+[``A Top-Down Approach to Estimating Spatially Heterogeneous Impacts of Development Aid on Vegetative Carbon Sequestration``](https://www.mdpi.com/2071-1050/9/3/409) (with Daniel Runfola, Ariel BenYishay, Jeffery Tanner, Graeme Buchanan, Jyoteshwar Nagol, Matthias Leu, Seth Goodman, and Rachel Trichler). 2017. *Sustainability*
 
-## Markdown guide
+[``Taking the health aid debate to the subnational level: the impact and allocation of foreign health aid in Malawi``](https://gh.bmj.com/content/2/1/e000129) (with Carrie B. Dolan, Matthias Leu, and Daniel Runfola). 2017. *BMJ Global Health*
 
-### Header three
+[``Developing Conceptual and Methodological Foundations in Community Engagement``](https://digitalcommons.northgeorgia.edu/jces/vol8/iss1/3/) (with David P. Aday Jr., Joanna K. Weeks, Christiana E. Sherman, and Rebecca L. Silverstein). 2015. *Journal of Community Engagement and Scholarship*
 
-#### Header four
+## Working Papers
 
-##### Header five
+## Blogs
 
-###### Header six
-
-## Blockquotes
-
-Single line blockquote:
-
-> Quotes are cool.
-
-## Tables
-
-### Table 1
-
-| Entry            | Item   |                                                              |
-| --------         | ------ | ------------------------------------------------------------ |
-| [John Doe](#)    | 2016   | Description of the item in the list                          |
-| [Jane Doe](#)    | 2019   | Description of the item in the list                          |
-| [Doe Doe](#)     | 2022   | Description of the item in the list                          |
-
-### Table 2
-
-| Header1 | Header2 | Header3 |
-|:--------|:-------:|--------:|
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
-|-----------------------------|
-| cell1   | cell2   | cell3   |
-| cell4   | cell5   | cell6   |
-|=============================|
-| Foot1   | Foot2   | Foot3   |
-
-## Definition Lists
-
-Definition List Title
-:   Definition list division.
-
-Startup
-:   A startup company or startup is a company or temporary organization designed to search for a repeatable and scalable business model.
-
-#dowork
-:   Coined by Rob Dyrdek and his personal body guard Christopher "Big Black" Boykins, "Do Work" works as a self motivator, to motivating your friends.
-
-Do It Live
-:   I'll let Bill O'Reilly [explain](https://www.youtube.com/watch?v=O_HyZ5aW76c "We'll Do It Live") this one.
-
-## Unordered Lists (Nested)
-
-  * List item one 
-      * List item one 
-          * List item one
-          * List item two
-          * List item three
-          * List item four
-      * List item two
-      * List item three
-      * List item four
-  * List item two
-  * List item three
-  * List item four
-
-## Ordered List (Nested)
-
-  1. List item one 
-      1. List item one 
-          1. List item one
-          2. List item two
-          3. List item three
-          4. List item four
-      2. List item two
-      3. List item three
-      4. List item four
-  2. List item two
-  3. List item three
-  4. List item four
-
-## Buttons
-
-Make any link standout more when applying the `.btn` class.
-
-## Notices
-
-**Watch out!** You can also add notices by appending `{: .notice}` to a paragraph.
-{: .notice}
-
-## HTML Tags
-
-### Address Tag
-
-<address>
-  1 Infinite Loop<br /> Cupertino, CA 95014<br /> United States
-</address>
-
-### Anchor Tag (aka. Link)
-
-This is an example of a [link](http://github.com "Github").
-
-### Abbreviation Tag
-
-The abbreviation CSS stands for "Cascading Style Sheets".
-
-*[CSS]: Cascading Style Sheets
-
-### Cite Tag
-
-"Code is poetry." ---<cite>Automattic</cite>
-
-### Code Tag
-
-You will learn later on in these tests that `word-wrap: break-word;` will be your best friend.
-
-### Strike Tag
-
-This tag will let you <strike>strikeout text</strike>.
-
-### Emphasize Tag
-
-The emphasize tag should _italicize_ text.
-
-### Insert Tag
-
-This tag should denote <ins>inserted</ins> text.
-
-### Keyboard Tag
-
-This scarcely known tag emulates <kbd>keyboard text</kbd>, which is usually styled like the `<code>` tag.
-
-### Preformatted Tag
-
-This tag styles large blocks of code.
-
-<pre>
-.post-title {
-  margin: 0 0 5px;
-  font-weight: bold;
-  font-size: 38px;
-  line-height: 1.2;
-  and here's a line of some really, really, really, really long text, just to see how the PRE tag handles it and to find out how it overflows;
-}
-</pre>
-
-### Quote Tag
-
-<q>Developers, developers, developers&#8230;</q> &#8211;Steve Ballmer
-
-### Strong Tag
-
-This tag shows **bold text**.
-
-### Subscript Tag
-
-Getting our science styling on with H<sub>2</sub>O, which should push the "2" down.
-
-### Superscript Tag
-
-Still sticking with science and Isaac Newton's E = MC<sup>2</sup>, which should lift the 2 up.
-
-### Variable Tag
-
-This allows you to denote <var>variables</var>.
+* [World Bank Blogs](https://blogs.worldbank.org/team/robert-marty)
+* [AidData Blogs](https://www.aiddata.org/people/robert-marty)
