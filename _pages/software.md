@@ -9,6 +9,10 @@ redirect_from:
 
 ## R Packages
 
+### googletraffic
+A package designed to extract live traffic information from Google Maps into a georeferenced raster. Facilitates analysis of Google traffic data; for example, for merging traffic information with other datsets and examining trends in traffic over time.
+* [Github Repo](https://github.com/dime-worldbank/googletraffic)
+
 ### geoSIMEX
 A package designed to incorporate spatial imprecision into regression analysis. Method based on the Simulation and Extrapolation Method (SIMEX), which is one approach to incorporate measurement imprecision into regression analysis. geoSIMEX adapts SIMEX to handle spatial imprecision.
 * [Github Repo](https://github.com/DanRunfola/geoSIMEX)
