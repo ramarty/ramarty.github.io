@@ -27,6 +27,7 @@ exclude:
   - Gemfile.lock
   - LICENSE
   - README.md
+  - CLAUDE.md
   - vendor
   - images/marty_rob_whitebackground.png # full-size original; the site uses rob-marty.webp
 
