@@ -1,0 +1,23 @@
+---
+layout: default
+title: "Trainings"
+permalink: /trainings/
+---
+<div class="page">
+  <img class="map" src="{{ '/images/map-trainings.svg' | relative_url }}" alt="">
+  <h1>Trainings</h1>
+  <p class="lead">Selected trainings conducted at the World Bank.</p>
+  <ul class="entries">
+    {% for s in site.data.trainings %}
+    <li>
+      <span class="aside">{{ s.language }}</span>
+      <div>
+        <h2>{{ s.name }}</h2>
+        <p>{{ s.description }}</p>
+        {% if s.note %}<p class="meta">{{ s.note }}</p>{% endif %}
+        <ul class="links">{% for l in s.links %}<li><a href="{{ l.url | escape }}">{{ l.name }}</a></li>{% endfor %}</ul>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

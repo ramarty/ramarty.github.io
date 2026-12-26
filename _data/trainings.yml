@@ -1,0 +1,39 @@
+# TRAININGS
+# ------------------------------------------------------------------
+# To add a training: copy the template below, paste it into the list,
+# remove the "# " at the start of each line, and fill it in.
+# "note" is optional: your role, if you did not lead the whole training.
+#
+# - name: "Training name"
+#   language: "R"
+#   description: "One or two sentences on what it covers."
+#   note: "Contributed to the geospatial session"
+#   links:
+#     - name: "GitHub"
+#       url: "https://..."
+# ------------------------------------------------------------------
+
+- name: "Monitoring Economies from Space Using Nighttime Lights"
+  language: "R and Python"
+  description: "Using nighttime lights for economic analysis: data sources, querying and aggregating NASA Black Marble data, and handling data quality issues such as cloud cover."
+  links:
+    - name: "Website"
+      url: "https://worldbank.github.io/ntl-training/"
+    - name: "GitHub"
+      url: "https://github.com/worldbank/ntl-training"
+
+- name: "R for Data Analysis"
+  language: "R"
+  description: "An introduction to R for development research, from the basics of the language to data wrangling, visualization and descriptive analysis."
+  note: "Contributed to the geospatial session"
+  links:
+    - name: "GitHub"
+      url: "https://github.com/worldbank/dime-r-training"
+
+- name: "Python for Data Science"
+  language: "Python"
+  description: "An introduction to programming, the foundations of Python for data science, and stand-alone sessions on advanced topics."
+  note: "Contributed to the geospatial session"
+  links:
+    - name: "GitHub"
+      url: "https://github.com/worldbank/dec-python-course/tree/main"
