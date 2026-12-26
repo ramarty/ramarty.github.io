@@ -34,6 +34,9 @@
   venue: "Travel Behaviour and Society"
   url: "https://www.sciencedirect.com/science/article/pii/S2214367X26001006"
   authors: "Sveta Milusheva"
+  links:
+    - name: "Replication Package"
+      url: "https://github.com/dime-worldbank/crowdsourcing-safety"
 
 - title: "Measuring urban congestion using origin-destination travel times and road-segment traffic levels: evidence from Nairobi"
   type: article
@@ -42,6 +45,9 @@
   venue: "Annals of GIS"
   url: "https://www.tandfonline.com/doi/full/10.1080/19475683.2026.2751812"
   authors: "Sveta Milusheva"
+  links:
+    - name: "Replication Package"
+      url: "https://github.com/dime-worldbank/travel-time-traffic"
 
 - title: "The impact of Ethiopia’s road investment program on economic development and land use: evidence from satellite data"
   type: article
@@ -61,6 +67,9 @@
   venue: "Nature Scientific Reports"
   url: "https://pubmed.ncbi.nlm.nih.gov/38326444/"
   authors: "Alice Duhaut"
+  links:
+    - name: "Replication Package"
+      url: "https://github.com/ramarty/big-data-poverty-estimation"
 
 - title: "The evolution of the COVID-19 pandemic through the lens of google searches"
   type: article
@@ -96,6 +105,10 @@
   links:
     - name: "Replication Package"
       url: "https://github.com/worldbank/geolocation-twitter-urban-planning"
+    - name: "Dataset (1)"
+      url: "https://microdata.worldbank.org/index.php/catalog/3868"
+    - name: "Dataset (2)"
+      url: "https://microdata.worldbank.org/index.php/catalog/3820"
     - name: "Feature in World Development Report 2021"
       url: "https://wdr2021.worldbank.org/spotlights/repurposing-data-to-make-roads-safer/"
 
