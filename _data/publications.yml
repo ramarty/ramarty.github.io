@@ -1,0 +1,193 @@
+# PUBLICATIONS
+# ------------------------------------------------------------------
+# To add a paper: copy the template below, paste it at the top of the
+# list (newest first), remove the "# " at the start of each line, and
+# fill it in.
+#
+#   type     article = "Peer-reviewed articles", chapter = "Book chapters",
+#            working = "Working papers"
+#   topics   articles only, optional; any of: transport, geospatial, economics, aid
+#            (the list is in _data/topics.yml)
+#   authors  co-authors only; leave the line out if there are none
+#   editors, publisher   book chapters only (venue is the book title)
+#   links    optional; add as many as you like, or leave it out
+#
+# Keep the quotation marks: they let titles contain colons.
+# When a working paper is published, change its type, year, venue and url.
+#
+# - title: "Paper title"
+#   type: article
+#   topics: [transport, geospatial]
+#   year: 2026
+#   venue: "Journal name"
+#   url: "https://..."
+#   authors: "First Author, Second Author, and Third Author"
+#   links:
+#     - name: "Replication package"
+#       url: "https://..."
+# ------------------------------------------------------------------
+
+- title: "What passengers reveal: Measuring safety and transit quality in informal transport with crowdsourced feedback"
+  type: article
+  topics: [transport, geospatial]
+  year: 2027
+  venue: "Travel Behaviour and Society"
+  url: "https://www.sciencedirect.com/science/article/pii/S2214367X26001006"
+  authors: "Sveta Milusheva"
+
+- title: "Measuring urban congestion using origin-destination travel times and road-segment traffic levels: evidence from Nairobi"
+  type: article
+  topics: [transport, geospatial]
+  year: 2026
+  venue: "Annals of GIS"
+  url: "https://www.tandfonline.com/doi/full/10.1080/19475683.2026.2751812"
+  authors: "Sveta Milusheva"
+
+- title: "The impact of Ethiopia’s road investment program on economic development and land use: evidence from satellite data"
+  type: article
+  topics: [transport, geospatial, economics]
+  year: 2026
+  venue: "Journal of Economic Geography"
+  url: "https://academic.oup.com/joeg/article-abstract/26/4/523/8675916"
+  authors: "Simon Alder, Kevin Croke, Alice Duhaut, and Ariana Vaisey"
+  links:
+    - name: "Working Paper Version"
+      url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099332404062230683/idu073a7158605532046490b712098aed9008539"
+
+- title: "Global poverty estimation using private and public sector big data sources"
+  type: article
+  topics: [geospatial]
+  year: 2024
+  venue: "Nature Scientific Reports"
+  url: "https://pubmed.ncbi.nlm.nih.gov/38326444/"
+  authors: "Alice Duhaut"
+
+- title: "The evolution of the COVID-19 pandemic through the lens of google searches"
+  type: article
+  topics: [geospatial]
+  year: 2023
+  venue: "Nature Scientific Reports"
+  url: "https://www.nature.com/articles/s41598-023-41675-4"
+  authors: "Manuel Ramos-Maqueda, Nausheen Khan, and Arndt Reichert"
+  links:
+    - name: "Replication Package"
+      url: "https://github.com/dime-worldbank/covid-gtrends"
+    - name: "Interactive Dashboard"
+      url: "https://datanalytics.worldbank.org/covid_gtrends/"
+
+- title: "The cash crop revolution, colonialism and economic reorganization in Africa"
+  type: article
+  topics: [economics]
+  year: 2022
+  venue: "World Development"
+  url: "https://www.sciencedirect.com/science/article/pii/S0305750X22001243?utm_campaign=STMJ_AUTH_SERV_PUBLISHED&utm_medium=email&utm_acid=188265230&SIS_ID=&dgcid=STMJ_AUTH_SERV_PUBLISHED&CMX_ID=&utm_in=DM265225&utm_source=AC_"
+  authors: "Philip Roessler, Yannick Pengl, Kyle Sorlie Titlow, and Nicolas Van de Walle"
+  links:
+    - name: "Replication Package"
+      url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/X81TA8"
+
+- title: "Applying machine learning and geolocation techniques to social media data (Twitter) to develop a resource for urban planning"
+  type: article
+  topics: [transport, geospatial]
+  year: 2021
+  venue: "PLOS ONE"
+  url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0244317"
+  authors: "Sveta Milusheva, Guadalupe Bedoya, Sarah Williams, Elizabeth Resor, and Arianna Legovini"
+  links:
+    - name: "Replication Package"
+      url: "https://github.com/worldbank/geolocation-twitter-urban-planning"
+    - name: "Feature in World Development Report 2021"
+      url: "https://wdr2021.worldbank.org/spotlights/repurposing-data-to-make-roads-safer/"
+
+- title: "Foreign Aid and Soft Power: Great Power Competition in Africa in the Early 21st Century"
+  type: article
+  topics: [aid]
+  year: 2021
+  venue: "British Journal of Political Science"
+  url: "https://www.cambridge.org/core/journals/british-journal-of-political-science/article/abs/foreign-aid-and-soft-power-great-power-competition-in-africa-in-the-early-twentyfirst-century/55AECCCE48807135072DCB453ED492F1"
+  authors: "Robert Blair and Philip Roessler"
+  links:
+    - name: "Replication Package"
+      url: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HEZ7ZV"
+    - name: "Feature in Washington Post"
+      url: "https://www.washingtonpost.com/outlook/2021/12/30/best-work-political-economy-2021/"
+
+- title: "Assessing the causal impact of Chinese aid on vegetative land cover in Burundi and Rwanda under conditions of spatial imprecision"
+  type: article
+  topics: [geospatial, aid]
+  year: 2019
+  venue: "Development Engineering"
+  url: "https://www.sciencedirect.com/science/article/pii/S2352728517301173"
+  authors: "Seth Goodman, Michael LeFew, Carrie Dolan, Ariel BenYishay, and Daniel Runfola"
+
+- title: "Financial inclusion and micro, small, and medium enterprises (MSMEs) growth in Uganda"
+  type: article
+  year: 2019
+  venue: "Journal of Innovation and Entrepreneurship"
+  url: "https://innovation-entrepreneurship.springeropen.com/articles/10.1186/s13731-019-0110-2"
+  authors: "Corti Paul Lakuma and Fred Muhumuza"
+
+- title: "The impact of aid on health outcomes in Uganda"
+  type: article
+  topics: [economics, aid]
+  year: 2018
+  venue: "Health Economics"
+  url: "https://onlinelibrary.wiley.com/doi/abs/10.1002/hec.3632"
+  authors: "Tonny Odokonyero, Tony Muhumuza, Alex T. Ijjo, and Godfrey Owot Moses"
+  links:
+    - name: "Working paper version"
+      url: "https://www.aiddata.org/publications/sub-national-perspectives-on-aid-effectiveness-impact-of-aid-on-health-outcomes-in-uganda"
+
+- title: "A Top-Down Approach to Estimating Spatially Heterogeneous Impacts of Development Aid on Vegetative Carbon Sequestration"
+  type: article
+  topics: [geospatial, aid]
+  year: 2017
+  venue: "Sustainability"
+  url: "https://www.mdpi.com/2071-1050/9/3/409"
+  authors: "Daniel Runfola, Ariel BenYishay, Jeffery Tanner, Graeme Buchanan, Jyoteshwar Nagol, Matthias Leu, Seth Goodman, and Rachel Trichler"
+
+- title: "Taking the health aid debate to the subnational level: the impact and allocation of foreign health aid in Malawi"
+  type: article
+  topics: [aid]
+  year: 2017
+  venue: "BMJ Global Health"
+  url: "https://gh.bmj.com/content/2/1/e000129"
+  authors: "Carrie B. Dolan, Matthias Leu, and Daniel Runfola"
+
+- title: "Survival Analysis of Regional Unemployment in Uganda: Evidence from the Uganda National Panel Survey (UNPS)"
+  type: article
+  topics: [economics]
+  year: 2016
+  venue: "African Development Review"
+  url: "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-8268.12173"
+  authors: "Corti Paul Lakuma and Annette Kuteesa"
+
+- title: "Developing Conceptual and Methodological Foundations in Community Engagement"
+  type: article
+  year: 2015
+  venue: "Journal of Community Engagement and Scholarship"
+  url: "https://digitalcommons.northgeorgia.edu/jces/vol8/iss1/3/"
+  authors: "David P. Aday Jr., Joanna K. Weeks, Christiana E. Sherman, and Rebecca L. Silverstein"
+
+- title: "Impact of Urban and National Transport Systems"
+  type: chapter
+  year: 2027
+  venue: "Geospatial Impact Evaluation in Practice: Foundations, Methods, and Applications"
+  editors: "K. Singh, C. Zanuso and A. BenYishay"
+  publisher: "Taylor & Francis"
+  url: "https://www.routledge.com/Geospatial-Impact-Evaluation-in-Practice-Foundations-Methods-and-Applications/Singh-Zanuso-BenYishay/p/book/9781032777153"
+  authors: "Alice Duhaut and Geetika Nagpal"
+
+- title: "The Unintended Consequences of Curfews on Road Safety"
+  type: working
+  year: 2023
+  venue: "World Bank Policy Research Working Paper"
+  url: "https://elibrary.worldbank.org/doi/abs/10.1596/1813-9450-10393"
+  authors: "Guadalupe Bedoya, Amy Dolinger, Caitlin Dolkart, Arianna Legovini, and Sveta Milusheva"
+
+- title: "geoSIMEX: A Generalized Approach To Modeling Spatial Imprecision"
+  type: working
+  year: 2017
+  venue: "AidData Working Paper"
+  url: "https://www.aiddata.org/publications/geosimex-a-generalized-approach-to-modeling-spatial-imprecision"
+  authors: "Daniel Runfola, Seth Goodman, Michael Lefew, and Ariel BenYishay"

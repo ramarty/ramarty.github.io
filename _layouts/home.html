@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<div class="page home">
+  <img class="map" src="{{ '/images/map.svg' | relative_url }}" alt="">
+  <h1>About</h1>
+  <div class="intro">
+    <div class="bio">{{ content }}</div>
+    <ul class="links">
+      {% for p in site.profiles %}<li><a href="{{ p.url | escape }}">{{ p.name }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+  <img class="portrait" src="{{ '/images/rob-marty.webp' | relative_url }}" width="640" height="676" alt="Portrait of {{ site.author.name }}">
+</div>

@@ -1,0 +1,21 @@
+---
+layout: default
+title: "Software"
+permalink: /software/
+---
+<div class="page">
+  <img class="map" src="{{ '/images/map-software.svg' | relative_url }}" alt="">
+  <h1>Software</h1>
+  <ul class="entries">
+    {% for s in site.data.software %}
+    <li>
+      <span class="aside">{{ s.language }}</span>
+      <div>
+        <h2>{{ s.name }}</h2>
+        <p>{{ s.description }}</p>
+        <ul class="links">{% for l in s.links %}<li><a href="{{ l.url | escape }}">{{ l.name }}</a></li>{% endfor %}</ul>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>

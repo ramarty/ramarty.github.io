@@ -1,0 +1,61 @@
+# SOFTWARE
+# ------------------------------------------------------------------
+# To add a package: copy the template below, paste it into the list,
+# remove the "# " at the start of each line, and fill it in.
+#
+# - name: "Package name"
+#   language: "R"
+#   description: "One or two sentences on what it does."
+#   links:
+#     - name: "Website"
+#       url: "https://..."
+# ------------------------------------------------------------------
+
+- name: "BlackMarbleR and BlackMarblePy"
+  language: "R and Python"
+  description: "Retrieve nighttime lights data from NASA’s Black Marble project. The packages download the daily, monthly or yearly tiles covering a region of interest, then convert and mosaic them into georeferenced rasters."
+  links:
+    - name: "R package"
+      url: "https://worldbank.github.io/blackmarbler/"
+    - name: "Python package"
+      url: "https://worldbank.github.io/blackmarblepy/"
+    - name: "Blog post"
+      url: "https://blogs.worldbank.org/en/opendata/illuminating-insights-harnessing-nasas-black-marble-r-and-python-packages"
+
+- name: "rsocialwatcher"
+  language: "R"
+  description: "Query the Facebook Marketing API for social science research, including daily and monthly active users by location and characteristics."
+  links:
+    - name: "Website"
+      url: "https://worldbank.github.io/rsocialwatcher/"
+    - name: "Blog post"
+      url: "https://blogs.worldbank.org/en/opendata/beyond-the--likes---how-can-we-harness-facebook-s-marketing-data"
+
+- name: "googletraffic"
+  language: "R"
+  description: "Turn live traffic information from Google Maps into a georeferenced raster, to merge with other datasets or track traffic over time."
+  links:
+    - name: "GitHub"
+      url: "https://github.com/dime-worldbank/googletraffic"
+    - name: "Blog post"
+      url: "https://blogs.worldbank.org/en/opendata/introducing-googletraffic-r-package-new-tool-measure-congestion-across-large-spatial-areas"
+
+- name: "Smallholder farm detection"
+  language: "Python"
+  description: "Map smallholder farmland from satellite imagery using machine learning. The notebooks cover the full process in Google Earth Engine, from labelling training data to exporting the classified map."
+  links:
+    - name: "GitHub"
+      url: "https://github.com/dime-worldbank/smallholder-farm-detection"
+
+- name: "geoSIMEX"
+  language: "R"
+  description: "Account for spatial imprecision in regression analysis, using an adaptation of the Simulation and Extrapolation (SIMEX) method."
+  links:
+    - name: "GitHub"
+      url: "https://github.com/DanRunfola/geoSIMEX"
+    - name: "Blog post"
+      url: "https://www.aiddata.org/blog/geosimex-a-better-method-for-handling-geospatial-imprecision"
+    - name: "Working paper"
+      url: "https://www.aiddata.org/publications/geosimex-a-generalized-approach-to-modeling-spatial-imprecision"
+    - name: "Paper illustrating the method"
+      url: "https://www.sciencedirect.com/science/article/pii/S2352728517301173"

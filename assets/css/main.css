@@ -1,0 +1,99 @@
+:root {
+  --accent: #3d5480;
+  --ink: #111;
+  --muted: #5a6068;
+  --rule: #e4e8ec;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Base text size: 15px. Everything else scales from it. */
+html { font-size: 93.75%; scrollbar-gutter: stable; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 1rem/1.6 Helvetica, "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3, p, ul, ol { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { line-height: 1.4; text-wrap: balance; }
+h1 { font-size: 1.75rem; line-height: 1.2; letter-spacing: -0.02em; }
+h2, h3 { font-size: 1rem; }
+img { display: block; max-width: 100%; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 0.2em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* The faint map runs past the page edge; keep it from causing sideways scroll */
+html, body { overflow-x: clip; }
+
+/* Name and tabs on the left, page on the right */
+.site {
+  display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 3rem;
+  max-width: 68rem; margin-inline: auto; padding: 3.5rem 1.5rem 2rem;
+}
+header .name { display: block; font-size: 1.75rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; }
+header nav { display: flex; flex-direction: column; align-items: flex-start; gap: 0.5rem; margin-top: 1.75rem; }
+header a { color: var(--ink); }
+header a:hover { color: var(--accent); text-decoration: none; }
+header nav a[aria-current] { color: var(--accent); font-weight: 700; }
+main { min-width: 0; min-height: 60vh; }
+.page { position: relative; isolation: isolate; }
+.page h1 { font-weight: 400; }
+
+/* Faint map behind each page */
+.map {
+  position: absolute; z-index: -1; top: -1.5rem; right: -9rem; width: 36rem; max-width: none; pointer-events: none;
+  -webkit-mask-image: radial-gradient(closest-side, #000 35%, transparent);
+  mask-image: radial-gradient(closest-side, #000 35%, transparent);
+}
+
+/* About */
+.home { display: grid; grid-template-columns: minmax(0, 1fr) 13rem; column-gap: 3rem; align-items: start; }
+.home h1 { grid-column: 1 / -1; margin-bottom: 1.75rem; }
+.bio { margin-bottom: 1.75rem; }
+/* Links inside sentences get a light underline so they stand out from the text */
+.bio a { text-decoration: underline; text-decoration-color: #b4bdcc; text-underline-offset: 0.2em; }
+.bio a:hover { text-decoration-color: currentColor; }
+.bio p + p { margin-top: 1rem; }
+.portrait {
+  width: 13rem; height: 13rem; border-radius: 50%;
+  object-fit: cover; object-position: top; background: #f1f4f7;
+}
+
+/* Lists */
+.page > h2 { margin-top: 2.25rem; }
+.entries > li { display: grid; grid-template-columns: 7rem minmax(0, 1fr); margin-top: 1.5rem; }
+.entries > li[hidden], .topics[hidden] { display: none; }
+.topics { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.5rem; }
+.topics button {
+  padding: 0.125rem 0; border: 0; border-bottom: 1px solid transparent; background: none;
+  color: var(--muted); font: inherit; cursor: pointer;
+}
+.topics button:hover { color: var(--accent); }
+.topics button[aria-pressed="true"] { color: var(--accent); border-bottom-color: var(--accent); }
+.topics button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.aside, .meta { color: var(--muted); }
+.meta cite { color: var(--ink); }
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.entries .links { margin-top: 0.25rem; }
+
+footer { grid-column: 2; margin-top: 3.5rem; color: var(--muted); font-size: 0.867rem; }
+
+@media (max-width: 52rem) {
+  .site { grid-template-columns: minmax(0, 1fr); padding-top: 1.75rem; }
+  header { margin-bottom: 2.25rem; }
+  header nav { flex-direction: row; gap: 1.5rem; margin-top: 0.75rem; }
+  footer { grid-column: 1; }
+}
+
+@media (max-width: 40rem) {
+  .home { grid-template-columns: minmax(0, 1fr); }
+  .portrait { grid-row: 2; width: 10rem; height: 10rem; margin-bottom: 1.5rem; }
+  .map { top: -4rem; width: 30rem; }
+  .entries > li { grid-template-columns: minmax(0, 1fr); }
+}

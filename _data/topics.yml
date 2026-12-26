@@ -1,0 +1,10 @@
+# TOPICS: the filters above the peer-reviewed articles, in this order.
+# "id" is what you write in an article's "topics" line in publications.yml.
+- id: transport
+  name: "Transport & Urban"
+- id: geospatial
+  name: "Geospatial & Data Science"
+- id: economics # papers in economics journals only
+  name: "Economics"
+- id: aid
+  name: "Foreign Aid"
