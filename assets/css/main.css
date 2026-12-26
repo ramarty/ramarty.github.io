@@ -66,6 +66,7 @@ main { min-width: 0; min-height: 60vh; }
 }
 
 .lead { margin-top: 1rem; }
+.note { margin-top: 0.25rem; font-style: italic; }
 
 /* Lists */
 .page > h2 { margin-top: 2.25rem; }

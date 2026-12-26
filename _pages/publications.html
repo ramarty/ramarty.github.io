@@ -8,12 +8,13 @@ redirect_from:
 <div class="page">
   <img class="map" src="{{ '/images/map-publications.svg' | relative_url }}" alt="">
   <h1>Publications</h1>
-  {% assign kinds = "article|Peer-reviewed articles,chapter|Book chapters,working|Working papers" | split: "," %}
+  {% assign kinds = "article|Peer-reviewed articles,chapter|Book chapters,working|Working papers,policy|Select policy reports and briefs" | split: "," %}
   {% for k in kinds %}
   {% assign kind = k | split: "|" %}
   {% assign papers = site.data.publications | where: "type", kind[0] %}
   {% if papers.size > 0 %}
   <h2>{{ kind[1] }}</h2>
+  {% if kind[0] == "policy" %}<p class="note">I have contributed to the following select policy reports and briefs.</p>{% endif %}
   {% if kind[0] == "article" %}
   <div class="topics" role="group" aria-label="Filter articles by topic" hidden>
     <button type="button" data-topic="" aria-pressed="true">All</button>
@@ -27,7 +28,7 @@ redirect_from:
       <span class="aside">{{ p.year }}</span>
       <div>
         <h3><a href="{{ p.url | escape }}">{{ p.title }}</a></h3>
-        <p class="meta">{% if p.authors %}with {{ p.authors }}. {% endif %}{% if p.editors %}In {{ p.editors }} (Eds.), {% endif %}<cite>{{ p.venue }}</cite>{% if p.publisher %}. {{ p.publisher | escape }}{% endif %}</p>
+        {% if p.authors or p.venue %}<p class="meta">{% if p.authors %}with {{ p.authors }}. {% endif %}{% if p.editors %}In {{ p.editors }} (Eds.), {% endif %}<cite>{{ p.venue }}</cite>{% if p.publisher %}. {{ p.publisher | escape }}{% endif %}</p>{% endif %}
         {% if p.links %}<ul class="links">{% for l in p.links %}<li><a href="{{ l.url | escape }}">{{ l.name }}</a></li>{% endfor %}</ul>{% endif %}
       </div>
     </li>

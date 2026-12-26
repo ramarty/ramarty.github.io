@@ -5,7 +5,8 @@
 # fill it in.
 #
 #   type     article = "Peer-reviewed articles", chapter = "Book chapters",
-#            working = "Working papers"
+#            working = "Working papers", policy = "Select policy reports and briefs"
+#            (policy entries only need title, type, year and url)
 #   topics   articles only, optional; any of: transport, geospatial, economics, aid
 #            (the list is in _data/topics.yml)
 #   authors  co-authors only; leave the line out if there are none
@@ -204,3 +205,53 @@
   venue: "AidData Working Paper"
   url: "https://www.aiddata.org/publications/geosimex-a-generalized-approach-to-modeling-spatial-imprecision"
   authors: "Daniel Runfola, Seth Goodman, Michael Lefew, and Ariel BenYishay"
+
+- title: "Building Data Systems to Measure Urban Pollution. Leveraging experience in the context of Nairobi, Kenya"
+  type: policy
+  year: 2025
+  url: "https://thedocs.worldbank.org/en/doc/8ea767789018147d7a764a67427faa50-0090012025/measure-urban-pollution-nairobi-kenya"
+
+- title: "From Connectivity to Empowerment: Informing Resilient Transport Infrastructure Investments"
+  type: policy
+  year: 2025
+  url: "https://thedocs.worldbank.org/en/doc/2f23e2c94874cd37cddad17fe0cf332b-0090012025/original/Pakistan-country-brief.pdf"
+
+- title: "Driving Innovation: How Telematics Data Can Improve Road Safety"
+  type: policy
+  year: 2025
+  url: "https://thedocs.worldbank.org/en/doc/f6c4b387abad94d48e67b252d9198c1f-0090012025/driving-innovation-how-telematics-data-can-improve-road-safety"
+
+- title: "Building Data, Analytics and Evidence to Support Road Safety Policies in Kenya: Development Impact Group Policy Report"
+  type: policy
+  year: 2024
+  url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099062824091529433"
+
+- title: "Measuring Safety in Kenya’s Public Sector Vehicles Using Telematics and Passenger Feedback"
+  type: policy
+  year: 2024
+  url: "https://thedocs.worldbank.org/en/doc/8d14ba595052b0a20df8449b5f5855d3-0090012024/kenya-psv-telematics-and-passenger-feedback"
+
+- title: "The Impact of Corridor Investments in Iraq: Evidence from Big Data"
+  type: policy
+  year: 2024
+  url: "https://thedocs.worldbank.org/en/doc/824aa1417df7a30f18a34b9c9247f301-0090012024/original/DIME-brief-Impact-Corridors-Iraq-V1.pdf"
+
+- title: "Myanmar Economic Monitor: Livelihoods Under Threat"
+  type: policy
+  year: 2024
+  url: "https://thedocs.worldbank.org/en/doc/4a3168f50b0e4e216993c9aa6ab3fe25-0070012024/original/MEM-JUNE-2024-Livelihoods-under-Threat.pdf"
+
+- title: "Syria Economic Monitor: Conflict, Crises, and the Collapse of Household Welfare"
+  type: policy
+  year: 2024
+  url: "https://documents1.worldbank.org/curated/en/099515505222471242/pdf/IDU12e419274142fc14ff31baf411ef0c0aef81c.pdf"
+
+- title: "Syria Economic Monitor: Syria’s Economy in Ruins after a Decade-long War"
+  type: policy
+  year: 2023
+  url: "https://documents1.worldbank.org/curated/en/099720503172334463/pdf/IDU08b76f71b0bfa8045db09e8007c3df330e5fe.pdf#page=9"
+
+- title: "Police Electronic Crash Records and Analytics: Lessons from a Pilot in Nairobi"
+  type: policy
+  year: 2022
+  url: "https://documents1.worldbank.org/curated/en/099812409142212391/pdf/IDU0fa12afc501d270442e0a7b7039186f51bfab.pdf"
