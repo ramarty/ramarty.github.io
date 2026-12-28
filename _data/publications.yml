@@ -58,6 +58,8 @@
   url: "https://academic.oup.com/joeg/article-abstract/26/4/523/8675916"
   authors: "Simon Alder, Kevin Croke, Alice Duhaut, and Ariana Vaisey"
   links:
+    - name: "Replication Package"
+      url: "https://reproducibility.worldbank.org/catalog/420"
     - name: "Working Paper Version"
       url: "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099332404062230683/idu073a7158605532046490b712098aed9008539"
 
